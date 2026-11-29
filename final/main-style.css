@@ -16,18 +16,6 @@ header {
   padding-top: 10px;
 }
 
-/* IMAGE HOVER EFFECTS */
-
-/* Position each figure so the text can appear over its image */
-.pict figure {
-  /* Create a positioning reference for child elements */
-  position: relative;
-  /* Allow figures to sit alongside each other */
-  display: inline-block;
-  /* Show a hand cursor when hovering over the figure */
-  cursor: pointer;
-}
-
 /* Desktop Menu */
 .menu1 {
   display: flex;
@@ -53,7 +41,7 @@ header {
   background: none;
   border: none;
   font-size: 2em;
-  color: rgb(88, 54, 182);
+  color: lightgray;
 }
 
 .hamburger-menu button .fa-bars {
@@ -67,6 +55,7 @@ header {
 
 .close-menu:hover {
   cursor: pointer;
+  color: rgb(88, 54, 182);
 }
 
 /* Main Content and headings */
@@ -74,45 +63,35 @@ header {
 #wrapper {
   width: 100%;
   /* Center the container horizontally */
-  margin: 0 auto;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 h1 {
   text-align: center;
   font-size: 4em;
-  margin-top: 70px;
-  margin-bottom: 1em;
-  color: rgb(88, 54, 182);
-}
-
-header h2 {
-  margin-top: 0px;
-  margin-bottom: 30px;
-  text-align: center;
-  font-size: 20px;
-  color: darkgrey;
-}
-
-.stories_title {
-  text-align: center;
-  font-size: 3em;
+  margin-top: 80px;
+  margin-bottom: 80px;
   color: rgb(88, 54, 182);
 }
 
 .intro {
-  font-size: 2em;
-  margin-bottom: 1em;
+  font-size: 18px;
+  margin-bottom: 10px;
+  margin-left: 50px;
+  margin-right: 50px;
   text-align: center;
-  margin-top: 100px;
+  margin-top: 50px;
+  line-height: 35px;
 }
 
-header h3 {
-  margin-top: 0px;
-  margin-bottom: 10px;
+.description {
+  font-size: 16px;
+  margin-top: 15px;
   text-align: center;
-  font-size: 20px;
-  color: rgb(88, 54, 182);
 }
+
 
 /* Navigation bar */
 
@@ -159,26 +138,16 @@ section {
   text-align: justify;
 }
 
-/* Select the last paragraph inside an article */
-
-article p:last-child {
-  /* adding extra space below the final paragraph */
-  margin-bottom: 40px;
-}
-
-article h3 {
-  margin-bottom: 10px;
-  color: darkgrey;
-}
-
 /* Footer */
 footer {
+  width: 100%;
   margin-top: 50px;
   min-height: 70px;
   font-size: 10px;
   font-weight: lighter;
   text-align: center;
   font-style: italic;
+  box-sizing: border-box;
 }
 
 footer a {
@@ -189,143 +158,7 @@ footer a {
 
 .footerMenu {
   background: rgb(61, 61, 61);
-}
-
-/* Story Page layout */
-
-/* Left column f the story page */
-.left_stories {
-  /* Span 5 grid columns, from line 1 to 6 */
-  grid-column: 1 / 6;
-  margin: 0;
-  padding: 0;
-}
-
-/* Right column containing the story text */
-.stories {
-  margin: 0;
-  padding-top: 60px;
-  /* Increase text size by 20% */
-  font-size: 1.2em;
-  line-height: 1.5em;
-}
-
-.stories p {
-  margin-top: 0;
-}
-
-/* Desktop image grid */
-
-.pict {
-  gap: 0;
-  margin: 0;
-  padding-left: 680px;
-  width: 50%;
-  margin-top: -225px;
-}
-
-.im {
-  height: auto;
-
-  /* request a square image area */
-  aspect-ratio: 3 / 2;
-
-  /* fill the image area without stretching the image: the image may be cropped to fit */
-  object-fit: cover;
-
-  /* include the padding and borders in the element dimensions */
-  box-sizing: border-box;
-
-  /* remove the extra baseline space between inline images */
-  display: block;
-}
-
-/* social media container */
-.social-icons {
-  display: flex;
-  /* Arrange these icons in a row */
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 10px;
   width: 100%;
-  padding-top: 45px;
-}
-
-.social {
-  width: 30px;
-  height: 30px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-
-  color: white;
-  font-size: 15px;
-  text-decoration: none;
-  border-radius: 50%;
-  border: 1px solid white;
-  box-sizing: border-box;
-
-  /* adds a smooth animation when the icons transform or shadow changes */
-  transition: 0.3s ease;
-  box-shadow: 0.3s ease;
-  /* transform animates movement, rotation, or scaling over 0.3 seconds */
-}
-
-/* Individual brand colours */
-
-.facebook {
-  background: #1877f2;
-}
-
-.instagram {
-  /* sets the gradient direction to 45 degrees */
-  background: linear-gradient(
-    45deg,
-    #feda75,
-    #fa7e1e,
-    #d62976,
-    #962fbf,
-    #4f5bd5
-  );
-}
-
-.twitter {
-  background: black;
-}
-
-.tiktok {
-  background: #111111;
-}
-
-.youtube {
-  background: #ff0000;
-}
-
-.linkedin {
-  background: #0a66c2;
-}
-
-.github {
-  background: #24292f;
-}
-
-/* hover effects */
-
-.social:hover {
-  /* moves the icon upward by 6px and also enlarges it by 8% */
-  transform: translateY(-6px) scale(1.08);
-  /* adds shadow display has values horizontal offset, vertical offset, blur radius and shadow color */
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
-}
-
-/* Keyboard accessibility - applies these styles when the icon is focused using keyboard navigation, 
-such as the Tab key */
-.social:focus-visible {
-  /* adds a 3px lightblue outline around the icon to indicate keyboard focus */
-  outline: 3px solid #38bdf8;
-  /* Adds a 5px of space between the outline and the icon */
-  outline-offset: 5px;
 }
 
 /* Credits */
@@ -343,11 +176,18 @@ such as the Tab key */
 
 .button-container {
   display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 120px;
+  margin-top: 80px;
+}
+
+.button-group {
+  display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 30px;
-  margin-top: 100px;
-  margin-bottom: 60px;
+  width: 350px;
 }
 
 .custom-button {
@@ -381,10 +221,19 @@ such as the Tab key */
     align-items: center;
   }
 
-  .menu1 a,
-  .menu1 a:hover {
+  .hamburger-menu button:hover {
+  color: rgb(88, 54, 182);
+}
+
+  .menu1 a {
     text-decoration: none;
     color: rgb(88, 54, 182);
+    background-color: transparent;
+  }
+
+  .menu1 a:hover {
+    text-decoration: none;
+    color: rgb(61, 61, 61);
     background-color: transparent;
   }
 
@@ -416,6 +265,15 @@ such as the Tab key */
     right: 20px;
     font-size: 2em;
     color: rgb(88, 54, 182);
+  }
+
+  .close-menu:hover {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 2em;
+    color: rgb(61, 61, 61);
   }
 
   .hamburger-menu {
@@ -483,79 +341,17 @@ such as the Tab key */
   #wrapper {
     margin-top: 500px;
     position: relative;
-    width: 90%;
+    width: 100%;
     margin: 0 auto;
     /* prevent the wrapper from floating to one side */
     float: none;
   }
 
   footer {
+    width: 100%;
     margin-top: 40px;
     font-size: 12px;
     background: rgb(61, 61, 61);
-  }
-
-  /* Two column mobile image grid */
-
-  .pict {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-
-    width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-    grid-auto-flow: row;
-    align-items: start;
-    margin-bottom: 40px;
-  }
-
-  /* reset desktop positioning and constrain each grid item.
-  the special character ^ is a called a caret.
-  in CSS, when used inside an attribute selector,
-  it means "start with".
-  ^= - means the attribute value must start with the specified text. */
-
-  .pict figure,
-  .pict [class^="im"] {
-    grid-column: auto;
-    grid-row: auto;
-
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-  }
-
-  /* Make images fit inside their columns */
-
-  .pict img {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-    box-sizing: border-box;
-  }
-
-  /* prevent hover effect from creating horizontal overflow */
-
-  .pict figure:hover img,
-  .pict .im:hover {
-    transform: none;
-  }
-
-  /* keep hover text inside the image */
-  .pict .hover-text {
-    max-width: calc(100% - 20%);
-    box-sizing: border-box;
-    white-space: normal;
   }
 
   /* Responsive button rows */
@@ -570,33 +366,17 @@ such as the Tab key */
   min-width: 100px;
 }
 
-  @media (max-width: 600px) {
-    .pict {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 5px;
-    }
-  }
+.button-container {
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
 
-  /* mobile story layout */
+.button-group {
+  width: 250px;
+}
 
-  .left_stories {
-    grid-column: 1 / 3;
-    margin: 0;
-    padding: 0;
-  }
-
-  .stories {
-    grid-column: 1 / 3;
-    margin: 0;
-    padding: 0;
-    font-size: 1.2em;
-    line-height: 1.5em;
-  }
-
-  /* mobile book grid */
-
-  .books {
-    grid-template-columns: auto auto;
-    gap: 16px;
-  }
+.custom-button {
+  width: 100%;
+}
 }
