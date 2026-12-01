@@ -8,6 +8,10 @@ body {
   /* Remove the browser's default outer page margins*/
   margin: 0;
   background-color: lightgray;
+
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 header {
@@ -20,9 +24,11 @@ header {
 .menu1 {
   display: flex;
   background: rgb(61, 61, 61);
-  justify-content: space-around;
+  justify-content: flex-end;
   align-items: center;
   height: 45px;
+  gap: 50px;
+  padding-right: 30px;
 }
 
 .menu1 a {
@@ -63,8 +69,10 @@ header {
 #wrapper {
   width: 100%;
   /* Center the container horizontally */
-  margin: 0;
-  padding: 0;
+  min-height: 100vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
   box-sizing: border-box;
 }
 
@@ -101,10 +109,11 @@ nav {
   /* First column: 60% of the grid width.
     Second column: the remaining available space */
   display: grid;
-  grid-template-columns: 60% 1fr;
+  grid-template-columns: auto 1fr;
   align-items: center;
   font-size: 2em;
   margin-top: 50px;
+  gap: 30px;
 }
 
 .logo {
@@ -116,6 +125,7 @@ nav a {
   text-decoration: none;
   color: lightgray;
   font-weight: bold;
+  white-space: nowrap;
 }
 
 nav a:hover {
@@ -124,6 +134,7 @@ nav a:hover {
 
 .menuI {
   text-align: right;
+  white-space: nowrap;
 }
 
 .menuI_active {
@@ -142,14 +153,12 @@ section {
 
 /* Footer */
 footer {
-  width: 100%;
-  margin-top: 50px;
+  margin-top: auto;
   min-height: 70px;
   font-size: 10px;
   font-weight: lighter;
   text-align: center;
   font-style: italic;
-  box-sizing: border-box;
 }
 
 footer a {
@@ -160,7 +169,6 @@ footer a {
 
 .footerMenu {
   background: rgb(61, 61, 61);
-  width: 100%;
 }
 
 /* Credits */
