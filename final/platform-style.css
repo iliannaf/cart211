@@ -64,7 +64,6 @@ header {
 
 #wrapper {
   width: 100%;
-  /* Center the container horizontally */
   margin: 0 auto;
 }
 
@@ -74,6 +73,7 @@ h1 {
   margin-top: 70px;
   margin-bottom: 1.5em;
   color: rgb(88, 54, 182);
+  font-style: italic;
 }
 
 .firstP {
@@ -129,8 +129,6 @@ h1 {
 /* Navigation bar */
 
 nav {
-  /* First column: 60% of the grid width.
-    Second column: the remaining available space */
   display: grid;
   grid-template-columns: auto 1fr;
   align-items: center;
@@ -164,8 +162,6 @@ nav a:hover {
   text-align: right;
   color: gray;
 }
-
-/* Section and articles */
 
 section {
   padding-right: 30px;
@@ -318,7 +314,6 @@ hr {
     width: 100%;
     height: 100%;
     background: lightgray;
-    /* stacks menu links vertically */
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -355,7 +350,6 @@ hr {
     align-items: center;
     width: 100%;
     height: 100vh;
-    /* keep the menu in place while scrolling */
     position: fixed;
     top: 0;
     left: 0;
@@ -368,9 +362,7 @@ hr {
     color: rgb(61, 61, 61);
   }
 
-  /* remove any grid column placement from the hamburger */
   .hamburger-menu {
-    /* let the browser position it automatically in a grid */
     grid-column: auto;
   }
 
@@ -411,7 +403,6 @@ hr {
     position: relative;
     width: 90%;
     margin: 0 auto;
-    /* prevent the wrapper from floating to one side */
     float: none;
   }
 
