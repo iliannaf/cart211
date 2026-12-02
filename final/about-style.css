@@ -341,12 +341,16 @@ footer a {
     width: 90%;
     margin: 0 auto;
     float: none;
+    box-sizing: border-box;
   }
 
   footer {
+    width: 100%;
     margin-top: 40px;
+    min-height: 70px;
     font-size: 12px;
     background: rgb(61, 61, 61);
+    box-sizing: border-box;
   }
 
   /* Responsive button rows */
